@@ -2,7 +2,10 @@
 
 1.1 Introduction to QFN-48 Package
 
-What is a Package?
+A semiconductor package is a metal, plastic, glass, or ceramic casing containing one or more electronic components. The package provides protection against corrosion and holds the contact pins or leads which are used to connect external circuits to the device. Package dissipates heat from the device and allows it to operate at higher temperatures, providing improved performance and reliability.
+
+![arduino board](https://user-images.githubusercontent.com/125267389/225407565-efef02cc-68d5-4dd5-bbaa-6193d04ec472.PNG)
+Figure 1.a
 
 Die
 
