@@ -65,4 +65,21 @@ Figure 1.c
 
 ## RTL to GDS flow in OpenLane software
 
-![image](https://user-images.githubusercontent.com/125267389/225448134-4f96da13-54a0-4b52-9128-22cbe360a1f5.png)
+![openlane_flow](https://user-images.githubusercontent.com/125267389/225448351-93df5804-1e15-41b2-8bcb-22cfa7123f58.PNG)
+
+
+
+## Introduction to Openlane - Design preparation and synthesis
+
+
+
+![floorplan_area](https://user-images.githubusercontent.com/125267389/225449088-8129060e-2e09-4f0f-a3ce-7130879dec3a.PNG)
+
+
+![pin_pacement_and _unplaced_cells](https://user-images.githubusercontent.com/125267389/225449504-de485a1a-722c-4188-840c-c2a873f22497.PNG)
+
+
+![post_floorplan](https://user-images.githubusercontent.com/125267389/225449627-cb45dbb0-f43c-4580-97a8-b5f1bf5f2843.PNG)
+
+
+
