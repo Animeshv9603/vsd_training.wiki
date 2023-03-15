@@ -63,3 +63,6 @@ Instruction Set Architecture (ISA) is the language in which the user communicate
 
 Figure 1.c
 
+## RTL to GDS flow in OpenLane software
+
+![image](https://user-images.githubusercontent.com/125267389/225448134-4f96da13-54a0-4b52-9128-22cbe360a1f5.png)
