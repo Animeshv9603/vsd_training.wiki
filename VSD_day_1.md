@@ -1,6 +1,6 @@
 # 1. INTRODUCTION TO OPENLANE EDA AND SKYWATER_130 PDK
 
-1.1 Introduction to QFN-48 Package
+## 1.1 Introduction to QFN-48 Package
 
 A semiconductor package is a metal, plastic, glass, or ceramic casing containing one or more electronic components. The package provides protection against corrosion and holds the contact pins or leads which are used to connect external circuits to the device. Package dissipates heat from the device and allows it to operate at higher temperatures, providing improved performance and reliability.
 
@@ -41,8 +41,18 @@ Figure 1.b shows the basic components a die may have i.e. SRAMs, PLL, ADC, DAC, 
 
 
 
-
-
 ![Capture](https://user-images.githubusercontent.com/125267389/225401315-1117a1b7-74db-400f-bc92-8fb25164223b.PNG)
 
-Figure 1.
+Figure 1.b
+
+
+### Implementation of hardware logic by softwares
+
+Figure 1.c shows the flow of communication between the software and the system chip.
+
+![software to hardware](https://user-images.githubusercontent.com/125267389/225441080-4c770a01-9e1f-4970-9cc0-ee1cae3c1a6b.PNG)
+
+Figure 1.c
+
+
+
