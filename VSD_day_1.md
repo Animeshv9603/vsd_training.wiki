@@ -8,11 +8,29 @@ A semiconductor package is a metal, plastic, glass, or ceramic casing containing
 
 Figure 1.a
 
-Die
+The above figure depicts an Arduino Leonardo package with the following components:
 
-IP
+1. Die - ATmega32u microcontroller is the brain of the package, processing logical information.
 
-Ports
+2. USB port - Can be used to program the package through your computer. 
+
+3. Indicator LEDs - Depicts the functionality of Arduino Board.
+
+4. DC Power - Powers the project without USB.
+
+5. Power Pins - Connects power to the circuit.
+
+6. ISP Connector - Updates bootloader software on the Arduino.
+
+7. Analog Pins - Used to connect sensors to the Arduino.
+
+8. Digital I/O - Can be used for both digital input and output (like powering LED)
+
+9. PWM -  These pins act as normal digital pins, but can also be used for something called Pulse-Width Modulation (PWM).
+
+10. AREF - sometimes used to set external reference voltage as the upper limit for analog input pins.
+
+The main functional 
 
 Macros
    * Hard Macro
