@@ -30,13 +30,19 @@ The above figure depicts an Arduino Leonardo package with the following componen
 
 10. AREF - sometimes used to set external reference voltage as the upper limit for analog input pins.
 
-The main functional 
 
-Macros
-   * Hard Macro
-   * Firm Macro
-   * Soft Macro
+Conventionally, a package has a single die connected to it using bumps but in modern systems, packaging can be 2.5D or 3D where two or more dies are mounted on the same package and can interact via interposer.
+
+Figure 1.b shows the basic components a die may have i.e. SRAMs, PLL, ADC, DAC, Macros, Ports, other IPs.
+
+* Macros are IPs that are optimized for power, area and performance. They are purchased and used in ASIC or FPGA design implementation flows.
+* Macros are classified into Hard Macro and Soft Macro.
+* Hardware Macros are block-level designs targeted for specific IC manufacturing technology. They are silicon tested and optimized for power or area or time. Soft Macros are in synthesizable  RTL form and have more flexibility compared to hard macros. 
+
+
+
+
 
 ![Capture](https://user-images.githubusercontent.com/125267389/225401315-1117a1b7-74db-400f-bc92-8fb25164223b.PNG)
 
-
+Figure 1.
