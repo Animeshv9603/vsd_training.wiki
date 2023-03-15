@@ -6,7 +6,7 @@ A semiconductor package is a metal, plastic, glass, or ceramic casing containing
 
 ![arduino board](https://user-images.githubusercontent.com/125267389/225407565-efef02cc-68d5-4dd5-bbaa-6193d04ec472.PNG)
 
-                          Figure 1.a
+Figure 1.a
 
 Die
 
