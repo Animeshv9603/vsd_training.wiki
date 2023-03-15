@@ -49,10 +49,17 @@ Figure 1.b
 ### Implementation of hardware logic by softwares
 
 Figure 1.c shows the flow of communication between the software and the system chip.
+* Application software is used to carry out a specific task by the user.
+* This software is written in a high-level language like C, Java, VB.
+* The high-level language is converted to low-level Assembly language by a compiler.
+* Assembly language interacts with the hardware using instruction sets.
+* These instruction sets are interpreted by an assembler and converted to hardware language i.e. 0s and 1s which can be understood by the hardware.
+
+Instruction Set Architecture (ISA) is the language in which the user communicates with the microprocessor. It consists of all the 'instructions' a user can ask the processor to perform. Reduced Instruction Set Computer V (RISC-V) architecture is an open source reduced Instruction Set Architecture (ISA) i.e., it efficiently implements only the instructions that are frequently used in programs, while the less common operations are implemented as subroutines.
+
+
 
 ![software to hardware](https://user-images.githubusercontent.com/125267389/225441080-4c770a01-9e1f-4970-9cc0-ee1cae3c1a6b.PNG)
 
 Figure 1.c
-
-
 
