@@ -71,6 +71,24 @@ Figure 1.c
 
 ## Introduction to Openlane - Design preparation and synthesis
 
+Steps for design preparation and synthesis:
+>> docker
+>> ./flow.tcl -interactive
+>> package require openlane 0.9
+>> prep -design picorv32a
+>> run_synthesis
+
+
+Observations:
+
+Number of cells : 23137
+Area : 206893
+tns : -2.95
+wns : -270
+
+![slack_voilated](https://user-images.githubusercontent.com/125267389/225540051-30d6db6d-d52a-4be2-b40e-a7631ecf9d69.PNG)
+
+
 
 
 ![floorplan_area](https://user-images.githubusercontent.com/125267389/225449088-8129060e-2e09-4f0f-a3ce-7130879dec3a.PNG)
