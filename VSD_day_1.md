@@ -81,7 +81,7 @@ docker
 
  * prep -design picorv32a
 
- * run_synthesis
+ * run_synthesis (clk_period 12)
 
 
 Observations:
