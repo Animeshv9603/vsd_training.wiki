@@ -86,12 +86,12 @@ docker
 
 Observations:
 
-Number of cells : 23137
-Area : 206893
-tns : -2.95
-wns : -270
+Number of cells : 15337
+Area : 150541
+tns : -25.34
+wns : -3272
 
-![slack_voilated](https://user-images.githubusercontent.com/125267389/225540051-30d6db6d-d52a-4be2-b40e-a7631ecf9d69.PNG)
+![slack](https://user-images.githubusercontent.com/125267389/225545287-2a66722b-f303-4f98-aad2-3b135aa031c6.PNG)
 
 Figure 1.e
 
