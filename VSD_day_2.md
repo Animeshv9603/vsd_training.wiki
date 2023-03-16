@@ -30,8 +30,13 @@ Figure 2.a
 
 ![image](https://user-images.githubusercontent.com/125267389/225572001-545691d0-30cf-4796-872d-97e1b5aed969.png)
 
+Figure 2.b
  
+* **Power Planning** is done to ensure each component of the die has access to a reliable source of power supply. 
+  Bad powerplanning may cause **ground bounce** or **voltage droop** when large number of caps charge and discharge at the same time.
 
+* 
+  
 
  
 
