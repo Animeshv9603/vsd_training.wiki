@@ -12,9 +12,25 @@ Placement - It is the process of finalizing the location for each cell, macro, I
 ###Floorplanning and Placement involve the following steps:
 
 * Determining **Utilization Factor** i.e. defining the width and height of the core.
-  Utilization factor - 
-
+  Utilization factor - Area_occupied_by_netlist/Total_area_of_the_core
+ 
 ![area](https://user-images.githubusercontent.com/125267389/225558351-0240668f-a909-4995-b635-dc77ff39d796.PNG)
+
+Figure 2.a
+
+* Defining locations of **Preplaced Cells** (cells placed before routing )
+ The IPs/blocks have user-defined locations, and hence are placed in the chip before automated placement-and-routing and are called **Pre-placed Cells**.
+ Automated placement and routing tools place the remaining logical cells in the design onto the chip.
+
+* Surround pre-placed cells with de-coupling capacitors
+ During switching operation, the circuit demands switching current i.e. peak current (Ipeak).
+ Due to the presence of Rdd, Ldd there will be a voltage drop across the cell and the voltage would drop to VDD' from VDD, thus affecting timing and 
+ functionality.
+ Decoupling capacitors provides charge to the switching cell during switching.
+
+![image](https://user-images.githubusercontent.com/125267389/225572001-545691d0-30cf-4796-872d-97e1b5aed969.png)
+
+ 
 
 
  
