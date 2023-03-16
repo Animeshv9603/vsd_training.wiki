@@ -67,6 +67,7 @@ Figure 1.c
 
 ![openlane_flow](https://user-images.githubusercontent.com/125267389/225448351-93df5804-1e15-41b2-8bcb-22cfa7123f58.PNG)
 
+Figure 1.d
 
 
 ## Introduction to Openlane - Design preparation and synthesis
@@ -92,7 +93,7 @@ wns : -270
 
 ![slack_voilated](https://user-images.githubusercontent.com/125267389/225540051-30d6db6d-d52a-4be2-b40e-a7631ecf9d69.PNG)
 
-
+Figure 1.e
 
 
 
