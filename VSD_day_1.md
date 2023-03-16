@@ -72,11 +72,11 @@ Figure 1.c
 ## Introduction to Openlane - Design preparation and synthesis
 
 Steps for design preparation and synthesis:
->> docker
->> ./flow.tcl -interactive
->> package require openlane 0.9
->> prep -design picorv32a
->> run_synthesis
+ docker
+ ./flow.tcl -interactive
+ package require openlane 0.9
+ prep -design picorv32a
+ run_synthesis
 
 
 Observations:
@@ -91,13 +91,6 @@ wns : -270
 
 
 
-![floorplan_area](https://user-images.githubusercontent.com/125267389/225449088-8129060e-2e09-4f0f-a3ce-7130879dec3a.PNG)
-
-
-![pin_pacement_and _unplaced_cells](https://user-images.githubusercontent.com/125267389/225449504-de485a1a-722c-4188-840c-c2a873f22497.PNG)
-
-
-![post_floorplan](https://user-images.githubusercontent.com/125267389/225449627-cb45dbb0-f43c-4580-97a8-b5f1bf5f2843.PNG)
 
 
 
