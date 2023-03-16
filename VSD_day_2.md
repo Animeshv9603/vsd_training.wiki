@@ -45,19 +45,25 @@ Figure 2.c Pin placement at uniform distance
 
 ## RUNNING FLOORPLAN AND PLACEMENT IN OPENLANE
 
-Design inputs:
+### Design inputs:
 
-sky130A tech file
-libs
-sdc
-config.tcl
+* sky130A tech file
 
-Settings:
+* libs
 
-FP_CORE_UTIL 35
-FP_ASPECT_RATIO 1
-FP_IO_H_METAL 4
-FP_IO_V_METAL 3
+* sdc
+
+* config.tcl
+
+### Settings:
+
+* FP_CORE_UTIL 35
+
+* FP_ASPECT_RATIO 1
+
+* FP_IO_H_METAL 4
+
+* FP_IO_V_METAL 3
 
 
 > run_floorplan
@@ -81,7 +87,7 @@ Figure 2.e Layout after floorplan
 
 >  magic -T sky130A.tech read lef tmp/merged.lef read def results/placement/picorv32a.placement.def
 
- magic -T sky130A.tech read lef tmp/merged.lef read def picorv32a.floorplan.def
+![floorplan](https://user-images.githubusercontent.com/125267389/225598133-f8c9414f-0b71-4400-8c34-ee09a8b6cb7f.png)
 
 Figure 2.f Layout after placement
 
