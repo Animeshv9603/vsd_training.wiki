@@ -72,11 +72,15 @@ Figure 1.c
 ## Introduction to Openlane - Design preparation and synthesis
 
 Steps for design preparation and synthesis:
- docker
- ./flow.tcl -interactive
- package require openlane 0.9
- prep -design picorv32a
- run_synthesis
+docker
+
+* ./flow.tcl -interactive
+
+*  package require openlane 0.9
+
+ * prep -design picorv32a
+
+ * run_synthesis
 
 
 Observations:
