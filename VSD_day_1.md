@@ -87,13 +87,22 @@ docker
 Observations:
 
 Number of cells : 15337
+
+![tempsnip](https://user-images.githubusercontent.com/125267389/225547090-b4e614aa-eabe-41af-afca-b090d220e7b2.png)
+
+Figure 1.e
+
+Flop Ratio : 1613/15337 = 0.105
+
 Area : 150541
+
 tns : -25.34
+
 wns : -3272
 
 ![slack](https://user-images.githubusercontent.com/125267389/225545287-2a66722b-f303-4f98-aad2-3b135aa031c6.PNG)
 
-Figure 1.e
+Figure 1.f
 
 
 
