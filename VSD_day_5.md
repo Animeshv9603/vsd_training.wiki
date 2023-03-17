@@ -15,12 +15,36 @@ There is a trade-off between tracing best path and performance.
 ![image](https://user-images.githubusercontent.com/125267389/225950474-975bb37b-a4b3-4b0a-87aa-eca30acbfed8.png)
 > Figure 5.b
 
+Design Rule Checks: Design rule checks are defined by the foundry for a particular technology node.
+
+* Min width metal rule
+* Min spacing rule
+* Min metal pitch
+* Min via pitch
+* Minimum area
+* Shorts voilation
+
 ## Power Distribution network and Routing
 
 PDN is already created during floorplan step in the latest openLANE version used.
 
 
 ## Global Routing and Detailed Routing
+
+Goals of routing:
+
+* Minimize total interconnect length.
+
+* Minimize the critical path delay. 
+
+* Complete the connection without increasing the total area of the block.
+
+* Minimizing congestion and hotspot.
+
+
+**GLobal Routing** - Global routing aims at identifying routable for nets in a shortest distance. It does not consider DRC rules.
+
+**Detailed Routing** - It performs DRC and timing aware routing on the net segments. It is the final routing for the design after CTS and timing.
 
 > Settings
 
