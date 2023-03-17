@@ -78,21 +78,21 @@ Table summarizing rise-fall slew
 
 1. Cout = 0.24 fF
 
-** rise_slew - 42.25 ps
+* rise_slew - 42.25 ps
 
-** fall_slew - 27.55 ps
+* fall_slew - 27.55 ps
 
 
 2. Cout = 2fF
 
-** rise_slew - 64 ps
+*  rise_slew - 64 ps
 
-** fall_slew - 43 ps
+* fall_slew - 43 ps
 
 
 3. Cout = 6fF
 
-** rise_slew = 146 ps
+* rise_slew = 146 ps
 
-** fall_slew - 50.72 ps
+* fall_slew - 50.72 ps
 
