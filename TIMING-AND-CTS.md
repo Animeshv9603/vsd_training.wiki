@@ -41,24 +41,24 @@ Thold - hold time
 
 ![inv_layout1](https://user-images.githubusercontent.com/125267389/225886935-6cf06948-ac4c-42c1-8291-190c0e762762.png)
 
-Figure 4.a
+> Figure 4.a
 
 
 
 ![inv_layout2](https://user-images.githubusercontent.com/125267389/225887028-ff6a390e-862c-4a3f-ac21-18d37b51e998.png)
 
-Figure 4.b
+> Figure 4.b
 
 
 
 ![grid](https://user-images.githubusercontent.com/125267389/225887186-fd008f66-e00d-4a2e-8d99-9cfe0eb5d81b.png)
 
-Figure 4.c
+> Figure 4.c
 
 
 
 ![lef_generation](https://user-images.githubusercontent.com/125267389/225887282-87130a5b-2bf1-4897-b1b3-de7a67e53f62.png)
 
-Figure 4.d LEF generation
+> Figure 4.d LEF generation
 
 
