@@ -62,3 +62,72 @@ Thold - hold time
 > Figure 4.d LEF generation
 
 
+
+## SYNTHESIS OBSERVATIONS
+
+> 'SYNTH_STRATEGY' : 'AREA 0'
+
+![area0_area](https://user-images.githubusercontent.com/125267389/225888271-b66f5932-373a-46d5-b27a-fb3a08867e8d.PNG)
+
+> Figure 4.d with SYTH_STRATEGY AREA 0
+
+
+![area0_synth](https://user-images.githubusercontent.com/125267389/225888556-ce535253-992e-4ff5-9169-2e284981c3fa.PNG)
+
+> Figure 4.e tns and wns with AREA 0
+
+
+> set ::env(SYNTH_STRATEGY) "DELAY 1"
+
+
+![vsdinv_synth](https://user-images.githubusercontent.com/125267389/225888896-0edd6fb3-421d-4bc5-8599-773a01c2d47a.PNG)
+
+> Figure 4.f 
+
+![tns_wns](https://user-images.githubusercontent.com/125267389/225889149-3c23ce4d-0afc-4fa4-ba6a-dce31fbfd5b6.PNG)
+
+> Figure 4.g
+
+
+settings used:
+
+![MicrosoftTeams-image (7)](https://user-images.githubusercontent.com/125267389/225889668-b27f6dc1-d465-4af2-bcb3-ceace76b2657.png)
+
+> Figure 4.h
+
+### Running cts
+
+![cts_wns_tns](https://user-images.githubusercontent.com/125267389/225890032-2e12cd1c-a63c-4073-85df-1a96baada69f.PNG)
+
+> Figure 4.i
+
+![cts_folder](https://user-images.githubusercontent.com/125267389/225890258-7f8dc419-36f9-4a41-8c25-2958856ada80.PNG)
+
+> Figure 4.k generated picorv32a.cts.def
+
+* Invoking openroad
+
+![openroad_settings](https://user-images.githubusercontent.com/125267389/225890721-5916d6a1-56f4-4c16-b66f-2df1b3d13fc1.PNG)
+
+Figure 4.l 
+
+
+* Checking timing
+
+![merged](https://user-images.githubusercontent.com/125267389/225892414-2c026bc7-e1bc-4b8a-818f-1e961c73fff7.jpg)
+
+> Figure 4.m
+
+* Setting liberty to typical
+
+> read_liberty $::env(LIB_SYNTH_COMPLETE)
+
+![merged2](https://user-images.githubusercontent.com/125267389/225893073-8ed1dc0c-19c9-4b1c-9d67-b3642474a423.jpg)
+
+Figure 4.n
+
+
+
+
+
+
