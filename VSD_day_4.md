@@ -124,10 +124,10 @@ Figure 4.l
 
 ![merged2](https://user-images.githubusercontent.com/125267389/225893073-8ed1dc0c-19c9-4b1c-9d67-b3642474a423.jpg)
 
-Figure 4.n
+> Figure 4.n
 
 
+![report_clk_skew_setup_hold](https://user-images.githubusercontent.com/125267389/225893772-f08b5a80-b936-4672-900d-2d28dd19f6e2.PNG)
 
-
-
+> Figure 4.o
 
